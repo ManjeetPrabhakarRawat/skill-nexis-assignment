@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Building a Better MERN Development Workflow",
+    "category": "MERN",
+    "date": "Aug 12, 2026",
+    "time": "6 min",
+    "excerpt": "A practical overview of how frontend, API and database layers fit together in a modern full-stack project."
+  },
+  {
+    "id": 2,
+    "title": "React Components That Stay Reusable",
+    "category": "React",
+    "date": "Aug 09, 2026",
+    "time": "5 min",
+    "excerpt": "Use props, composition and small responsibilities to create interfaces that are easier to extend."
+  },
+  {
+    "id": 3,
+    "title": "Designing REST APIs for Real Projects",
+    "category": "Backend",
+    "date": "Aug 06, 2026",
+    "time": "7 min",
+    "excerpt": "Explore clean endpoints, CRUD operations, middleware and validation in a maintainable API."
+  },
+  {
+    "id": 4,
+    "title": "AI Is Changing the Developer Toolkit",
+    "category": "AI",
+    "date": "Aug 03, 2026",
+    "time": "5 min",
+    "excerpt": "A balanced look at how AI-assisted tools can support learning, prototyping and software development."
+  },
+  {
+    "id": 5,
+    "title": "CSS Systems for Responsive Interfaces",
+    "category": "Frontend",
+    "date": "Jul 30, 2026",
+    "time": "6 min",
+    "excerpt": "Build consistent responsive layouts with spacing, typography and reusable visual patterns."
+  },
+  {
+    "id": 6,
+    "title": "From JSON Data to Dynamic React UI",
+    "category": "React",
+    "date": "Jul 27, 2026",
+    "time": "4 min",
+    "excerpt": "Turn structured JSON content into searchable, filterable cards using React state and rendering."
+  }
+]
